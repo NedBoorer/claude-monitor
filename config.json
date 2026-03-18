@@ -1,0 +1,10 @@
+{
+  "telegram": {
+    "botToken": "",
+    "chatId": ""
+  },
+  "pollIntervalMs": 3000,
+  "idleThresholdSec": 30,
+  "contextWarningPct": 25,
+  "logDir": "logs"
+}
